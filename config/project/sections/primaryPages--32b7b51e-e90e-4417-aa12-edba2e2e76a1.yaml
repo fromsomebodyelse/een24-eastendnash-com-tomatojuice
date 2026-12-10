@@ -1,22 +1,17 @@
 defaultPlacement: end
 enableVersioning: true
 entryTypes:
-  - 1ebdff74-dbfe-4228-987e-af312c3a0dd1 # Default
+  -
+    uid: 1ebdff74-dbfe-4228-987e-af312c3a0dd1 # Default
 handle: primaryPages
 maxAuthors: 1
+minAuthors: 1
 name: 'Primary Pages'
 previewTargets:
   -
-    __assoc__:
-      -
-        - label
-        - 'Primary entry page'
-      -
-        - urlFormat
-        - '{url}'
-      -
-        - refresh
-        - '1'
+    label: 'Primary entry page'
+    refresh: '1'
+    urlFormat: '{url}'
 propagationMethod: all
 siteSettings:
   955b60b7-99ed-4f91-a916-cdae209841e8: # East End Neighborhood Association
