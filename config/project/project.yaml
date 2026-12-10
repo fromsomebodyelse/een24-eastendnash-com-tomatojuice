@@ -1,4 +1,4 @@
-dateModified: 1720747201
+dateModified: 1796944380
 elementSources:
   craft\elements\Entry:
     -
@@ -68,7 +68,7 @@ system:
   edition: solo
   live: true
   name: 'East End Neighborhood Association'
-  schemaVersion: 5.0.0.21
+  schemaVersion: 5.12.0.2
   timeZone: America/Los_Angeles
 users:
   allowPublicRegistration: false
